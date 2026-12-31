@@ -1,0 +1,15 @@
+name: NevtunuzShop
+version: 1.0.1
+main: id.nevtunuz.shopeditor.ShopEditorPlugin
+api-version: '1.21'
+author: Nevtunuz
+depend: [Vault]
+softdepend: [DonutCore]
+commands:
+  shopedit:
+    description: OP GUI editor for DonutCore Shop YAML
+    usage: /shopedit
+permissions:
+  nevtunuz.shopedit:
+    description: Access Nevtunuz Shop Editor
+    default: op
